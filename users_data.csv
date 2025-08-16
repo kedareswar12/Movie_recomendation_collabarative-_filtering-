@@ -1,0 +1,31 @@
+user_id,preferred_categories,preferred_age_groups
+1,"['Vehicles', 'Puzzles']","['3-5 years', '13+ years']"
+2,"['Dolls', 'Action Figures']",['6-8 years']
+3,['Action Figures'],"['13+ years', '3-5 years']"
+4,['Puzzles'],['3-5 years']
+5,['Remote Control'],['3-5 years']
+6,"['Board Games', 'Remote Control']",['13+ years']
+7,"['Action Figures', 'Remote Control', 'Board Games']","['13+ years', '6-8 years']"
+8,"['Dolls', 'Arts & Crafts']","['3-5 years', '6-8 years']"
+9,"['Building Blocks', 'Arts & Crafts']","['9-12 years', '6-8 years']"
+10,['Action Figures'],"['13+ years', '0-2 years']"
+11,['Puzzles'],['13+ years']
+12,"['Building Blocks', 'Electronic']",['3-5 years']
+13,"['Educational', 'Building Blocks']","['13+ years', '6-8 years']"
+14,"['Arts & Crafts', 'Puzzles', 'Action Figures']","['0-2 years', '3-5 years']"
+15,"['Board Games', 'Vehicles']",['6-8 years']
+16,"['Remote Control', 'Dolls']","['3-5 years', '6-8 years']"
+17,"['Plush Toys', 'Educational', 'Action Figures']",['9-12 years']
+18,"['Action Figures', 'Vehicles']","['3-5 years', '6-8 years']"
+19,['Vehicles'],"['13+ years', '9-12 years']"
+20,"['Action Figures', 'Board Games', 'Arts & Crafts']",['13+ years']
+21,['Electronic'],['9-12 years']
+22,['Action Figures'],"['6-8 years', '0-2 years']"
+23,"['Dolls', 'Arts & Crafts']",['0-2 years']
+24,"['Puzzles', 'Outdoor']",['3-5 years']
+25,['Building Blocks'],"['0-2 years', '3-5 years']"
+26,"['Electronic', 'Outdoor', 'Dolls']","['3-5 years', '0-2 years']"
+27,"['Action Figures', 'Plush Toys']",['3-5 years']
+28,"['Electronic', 'Educational']",['3-5 years']
+29,['Arts & Crafts'],['9-12 years']
+30,"['Educational', 'Board Games']","['6-8 years', '9-12 years']"
